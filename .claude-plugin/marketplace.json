@@ -1,0 +1,17 @@
+{
+  "name": "claude-lounge",
+  "owner": {
+    "name": "maxime"
+  },
+  "metadata": {
+    "description": "Brainstorming-to-PRD toolkit for early-stage project ideation"
+  },
+  "plugins": [
+    {
+      "name": "claude-lounge",
+      "version": "0.1.0",
+      "source": "./plugin",
+      "description": "Brainstorming-to-PRD skill for turning scattered ideas into structured requirements"
+    }
+  ]
+}

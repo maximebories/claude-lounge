@@ -1,0 +1,8 @@
+{
+  "name": "claude-lounge",
+  "version": "0.1.0",
+  "description": "Brainstorming-to-PRD toolkit for early-stage project ideation",
+  "author": {
+    "name": "maxime"
+  }
+}
